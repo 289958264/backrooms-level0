@@ -1,0 +1,34 @@
+# CMake / 编译产物
+build/
+build_mingw/
+out/
+cmake-build-*/
+*.sln
+*.vcxproj
+*.vcxproj.*
+.vs/
+
+# 目标文件
+*.o
+*.obj
+*.lib
+*.a
+*.exe
+*.pdb
+*.ilk
+
+# 运行期产物
+*.bmp
+screenshot_*.bmp
+shots/
+shots_b/
+
+# 编辑器
+.vscode/
+.idea/
+*.user
+# 文档生成中间产物
+docs/_docx_img/
+docs/_preview*
+docs/_docx_check.txt
+tools/__pycache__/
