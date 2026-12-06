@@ -2,6 +2,8 @@
 
 > 计算机图形图像处理 · 上机作业
 > 纯 C++ / OpenGL 3.3 core 实现，全部场景几何与纹理在运行时由代码生成。
+>
+> 仓库：<https://github.com/289958264/backrooms-level0>
 
 ![长走廊](docs/screenshots/01_长走廊_有顶灯与纵深.png)
 

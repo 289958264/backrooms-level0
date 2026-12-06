@@ -32,3 +32,6 @@ docs/_docx_img/
 docs/_preview*
 docs/_docx_check.txt
 tools/__pycache__/
+
+# 仅本机使用的 GitHub API 推送脚本（github.com 被阻断时的替代通道）
+tools/push_via_api.py
